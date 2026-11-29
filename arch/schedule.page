@@ -189,24 +189,21 @@ Computer Architecture (Fall 2026)
     * [Term project: Linux for WebAssembly](https://hackmd.io/@MoonJam/linux-wasm-intro)
     * [RTMux: A Mixed-Criticality RISC-V Real-Time Microkernel with Linux Services for Space Avionics](https://docs.google.com/presentation/d/1tLe3WJoj3Y90TyeL-_iSyxSydhmymgPGKWFYNMjxHvw/edit?usp=sharing)
 
-
-* Week13 (Dec 1): Virtual Memory + Operating System + Vector Extension
-    - Announcement
-        * Quiz 5
+* Week13 (Dec 1): Quiz
+    - [Quiz5](https://hackmd.io/@sysprog/arch2026-quiz5): pipelined processor + cache + virtual memory / [solution](https://hackmd.io/@sysprog/arch2026-quiz5-sol)
     - [The Future of Mission Critical Edge Compute Is RISC-V](https://youtu.be/Clvg2q3cC8M)
         * [Lockstep systems](https://en.wikipedia.org/wiki/Lockstep_(computing)) are fault-tolerant computers that simultaneously perform identical operations in parallel. Borrowed from military marching terminology, these systems use redundancy to detect and correct errors. With two systems (dual modular redundancy), errors can be identified, and with three systems (triple modular redundancy), errors can be automatically corrected through majority voting.
         * [Customizing Linux Systems in Aerospace](https://docs.google.com/presentation/d/1pRThP2vP78nNeb3Ds2563eNJne8QeAC2mWF67_FnLKw/edit?usp=sharing)
     - UCB: [Operating Systems](https://www.youtube.com/playlist?list=PLDoI-XvXO0arq3vh2gcLvr5isLK4CuK3B)
+
+* Week14 (Dec 8): Virtual Memory + Operating System + Vector Extension
+    - Announcement
+        * In today’s class, we will discuss the progress of [Term project](https://hackmd.io/@sysprog/arch2026-projects) with the students.
     - RISC-V Vector extension (RVV)
         * [The Magic of RISC-V Vector Processing](https://youtu.be/Ozj_xU0rSyY)
         * [Introduction to the RISC-V Vector Extension](https://eupilot.eu/wp-content/uploads/2022/11/RISC-V-VectorExtension-1-1.pdf)
         * [The RISC-V Vector ISA Tutorial](https://riscv.org/wp-content/uploads/2018/05/15.20-15.55-18.05.06.VEXT-bcn-v1.pdf)
         * [RISC-V "V" Vector Extension](https://github.com/riscvarchive/riscv-v-spec/blob/master/v-spec.adoc)
-
-* Week14 (Dec 8): Quiz
-    - Announcement
-        * In today’s class, we will discuss the progress of [Term project](https://hackmd.io/@sysprog/arch2025-projects) with the students. Whether you are voluntarily or non-voluntarily participating in the Q&A, you should follow the assignment guidelines, prepare your HackMD notes, and set them to *public*. When the instructor talks with you, you should update HackMD note here. $\to$ [2025-12-02](https://hackmd.io/@sysprog/SJsiu3ib-l)
-    - [Quiz5](https://hackmd.io/@sysprog/arch2025-quiz5): pipelined processor + cache + virtual memory / [solution](https://hackmd.io/@sysprog/arch2025-quiz5-sol)
 
 * Week15 (Dec 15): Operating System, Multithreading
     - Announcement:
