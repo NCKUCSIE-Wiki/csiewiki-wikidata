@@ -194,11 +194,11 @@ Computer Architecture (Fall 2026)
     - [The Future of Mission Critical Edge Compute Is RISC-V](https://youtu.be/Clvg2q3cC8M)
         * [Lockstep systems](https://en.wikipedia.org/wiki/Lockstep_(computing)) are fault-tolerant computers that simultaneously perform identical operations in parallel. Borrowed from military marching terminology, these systems use redundancy to detect and correct errors. With two systems (dual modular redundancy), errors can be identified, and with three systems (triple modular redundancy), errors can be automatically corrected through majority voting.
         * [Customizing Linux Systems in Aerospace](https://docs.google.com/presentation/d/1pRThP2vP78nNeb3Ds2563eNJne8QeAC2mWF67_FnLKw/edit?usp=sharing)
-    - UCB: [Operating Systems](https://www.youtube.com/playlist?list=PLDoI-XvXO0arq3vh2gcLvr5isLK4CuK3B)
 
-* Week14 (Dec 8): Virtual Memory + Operating System + Vector Extension
+* Week14 (Dec 8): Operating System + Vector Extension
     - Announcement
-        * In today’s class, we will discuss the progress of [Term project](https://hackmd.io/@sysprog/arch2026-projects) with the students.
+        * In today's class, we will discuss the progress of [Term project](https://hackmd.io/@sysprog/arch2026-projects) with the students.
+    - UCB: [Operating Systems](https://www.youtube.com/playlist?list=PLDoI-XvXO0arq3vh2gcLvr5isLK4CuK3B)
     - RISC-V Vector extension (RVV)
         * [The Magic of RISC-V Vector Processing](https://youtu.be/Ozj_xU0rSyY)
         * [Introduction to the RISC-V Vector Extension](https://eupilot.eu/wp-content/uploads/2022/11/RISC-V-VectorExtension-1-1.pdf)
