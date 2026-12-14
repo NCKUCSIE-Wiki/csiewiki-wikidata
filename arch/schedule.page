@@ -198,7 +198,6 @@ Computer Architecture (Fall 2026)
 * Week14 (Dec 8): Operating System + Vector Extension
     - Announcement
         * In today's class, we will discuss the progress of [Term project](https://hackmd.io/@sysprog/arch2026-projects) with the students.
-    - UCB: [Operating Systems](https://www.youtube.com/playlist?list=PLDoI-XvXO0arq3vh2gcLvr5isLK4CuK3B)
     - RISC-V Vector extension (RVV)
         * [The Magic of RISC-V Vector Processing](https://youtu.be/Ozj_xU0rSyY)
         * [Introduction to the RISC-V Vector Extension](https://eupilot.eu/wp-content/uploads/2022/11/RISC-V-VectorExtension-1-1.pdf)
@@ -207,6 +206,11 @@ Computer Architecture (Fall 2026)
 
 * Week15 (Dec 15): Operating System, Multithreading
     - Announcement:
+        * [Assignment 3](https://hackmd.io/@sysprog/2026-arch-homework3) has four changes
+            1. The new due date is Dec 21, 2026. Google form opens on Dec 16.
+            2. `make check-bootcamp` wrongly reported two example cells as blanks: cell 17 of notebook 2.7 (a BitPat string) and cell 7 of notebook 3.6. The fix is in the upstream main, in pull request 5.
+            3. Build CodeTrial from source at the commit that your e-mail names.
+            4. A build from source has no GitHub client ID, and the sign-in of the defense link needs one.
         * Quiz6 is scheduled for Dec 22
             - [2025-Quiz6](https://hackmd.io/@sysprog/arch2025-quiz6) / [solution](https://hackmd.io/@sysprog/arch2025-quiz6-sol)
             - [2024-Quiz6](https://hackmd.io/@sysprog/arch2024-quiz6) / [solution](https://hackmd.io/@sysprog/arch2024-quiz6-sol)
@@ -215,7 +219,7 @@ Computer Architecture (Fall 2026)
             - [2021-Quiz7](https://hackmd.io/@sysprog/arch2021-quiz6) / [solution](https://hackmd.io/@sysprog/arch2021-quiz7-sol)
             - [2021-Quiz6](https://hackmd.io/@sysprog/arch2021-quiz6) / [solution](https://hackmd.io/@sysprog/arch2021-quiz6-sol)
             - [2020-Quiz6](https://hackmd.io/@sysprog/arch2020-quiz6) / [solution](https://hackmd.io/@sysprog/arch2020-quiz6-sol)
-        * [Term Projects](https://hackmd.io/@sysprog/arch2025-projects): You must provide the materials and demonstrate to the lecturer before **Jan 19, 2027**
+        * [Term Projects](https://hackmd.io/@sysprog/arch2026-projects): You must provide the materials and demonstrate to the lecturer before **Jan 19, 2027**
         * The instructor sent an email on December 15 with the subject line "Re: CompArch: Term Project Assigned — Read Carefully and Start Logging Early", outlining important guidelines and requirements for the term project. Students are required to read the email carefully and respond thoughtfully in accordance with the instructions provided.
     - [RISC-V Oral History Panel](https://youtu.be/lbMIuX28d18)
         +  Ecosystem: Software is King
